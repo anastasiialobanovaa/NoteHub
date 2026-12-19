@@ -1,0 +1,23 @@
+/* components/Loader/Loader.module.css */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.text {
+  margin: 0;
+  font-size: 16px;
+  color: var(--text-muted);
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}

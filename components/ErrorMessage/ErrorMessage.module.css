@@ -1,0 +1,11 @@
+/* components/ErrorMessage/ErrorMessage.module.css */
+.error {
+  margin: 0;
+  padding: 20px 24px;
+  text-align: center;
+  font-size: 16px;
+  color: #ff8a93;
+  background: rgba(240, 85, 97, 0.08);
+  border: 1px solid rgba(240, 85, 97, 0.3);
+  border-radius: 16px;
+}

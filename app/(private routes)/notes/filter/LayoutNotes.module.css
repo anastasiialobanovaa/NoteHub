@@ -1,0 +1,39 @@
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+  display: flex;
+  gap: 48px;
+  flex: 1;
+}
+
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.notesWrapper {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 1100px) {
+  .container {
+    gap: 32px;
+  }
+  .sidebar {
+    width: 220px;
+  }
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px 16px 48px;
+  }
+  .sidebar {
+    width: 100%;
+  }
+}

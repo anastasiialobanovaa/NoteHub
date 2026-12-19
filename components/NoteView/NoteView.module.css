@@ -1,0 +1,126 @@
+.note {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.tag {
+  padding: 2px 16px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #c9ccff;
+}
+
+.title {
+  margin: 14px 40px 12px 0;
+  font-size: clamp(26px, 4vw, 34px);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.date {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 24px;
+  font-size: 16px;
+  color: var(--text-muted);
+}
+
+.updated {
+  color: var(--text-dim);
+}
+
+.content {
+  margin: 0 0 32px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--text);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.error {
+  margin: 0 0 16px;
+  font-size: 15px;
+  color: var(--danger);
+}
+
+.actions {
+  align-self: stretch;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.deleteButton,
+.editButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 52px;
+  padding: 0 26px;
+  font-size: 17px;
+  font-weight: 600;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease, background-color 0.2s ease;
+}
+
+.deleteButton {
+  color: var(--danger);
+  background: rgba(240, 85, 97, 0.08);
+  border: 1px solid rgba(240, 85, 97, 0.45);
+}
+
+.deleteButton:hover:not(:disabled) {
+  background: rgba(240, 85, 97, 0.16);
+}
+
+.deleteButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.editButton {
+  color: #fff;
+  border: none;
+  background: var(--gradient);
+  box-shadow: var(--shadow-glow);
+}
+
+.editButton:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+/* edit / create form headings */
+.formTitle {
+  margin: 0 40px 8px 0;
+  font-size: clamp(26px, 4vw, 34px);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.formSubtitle {
+  margin: 0 0 28px;
+  font-size: 17px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 600px) {
+  .content {
+    font-size: 17px;
+    margin-bottom: 24px;
+  }
+  .actions > button {
+    flex: 1;
+    justify-content: center;
+    padding: 0 16px;
+  }
+}

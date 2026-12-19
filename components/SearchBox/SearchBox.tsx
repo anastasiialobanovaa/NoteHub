@@ -1,0 +1,32 @@
+// components/SearchBox/SearchBox.tsx
+"use client";
+
+import css from "./SearchBox.module.css";
+
+interface SearchBoxProps {
+  onSearch: (value: string) => void;
+}
+
+export default function SearchBox({ onSearch }: SearchBoxProps) {
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    onSearch(e.target.value);
+  };
+
+  return (
+    <label className={css.wrapper}>
+      <span className={css.label}>Search</span>
+      <span className={css.field}>
+        <svg className={css.icon} width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+        <input
+          className={css.input}
+          type="text"
+          placeholder="Search notes"
+          onChange={handleChange}
+        />
+      </span>
+    </label>
+  );
+}
